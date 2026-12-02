@@ -104,4 +104,50 @@ describe("poseMath", () => {
     );
     assert.ok(fastMove.position[0] > 6.8);
   });
+
+  it("snaps cleanly after face exit/re-entry gap and handles antipodal quaternions", () => {
+    const smoother = new PoseSmoother();
+    smoother.update(
+      {
+        position: [-6, 2, -45],
+        quaternion: [0, 0, 0, 1],
+        scale: 1,
+      },
+      1000,
+    );
+
+    // After >300ms tracking loss, re-entering at a new spot snaps immediately without lag/fly-in.
+    const reentered = smoother.update(
+      {
+        position: [5, -1, -52],
+        quaternion: [0, 0, 0, -1], // antipodal representation of identity rotation
+        scale: 1.04,
+      },
+      1500,
+    );
+    assert.deepEqual(reentered.position, [5, -1, -52]);
+
+    // Subsequent frame with +w hemisphere interpolates along shortest 0-radian arc (no 360 flip).
+    const nextFrame = smoother.update(
+      {
+        position: [5, -1, -52],
+        quaternion: [0, 0, 0, 1],
+        scale: 1.04,
+      },
+      1516,
+    );
+    assert.ok(Math.abs(Math.abs(nextFrame.quaternion[3]) - 1) < 1e-6);
+
+    // Manual recenter() resets initialization so next frame snaps cleanly.
+    smoother.reset();
+    const afterReset = smoother.update(
+      {
+        position: [0, 0, -48],
+        quaternion: [0, 0, 0, 1],
+        scale: 1,
+      },
+      1532,
+    );
+    assert.deepEqual(afterReset.position, [0, 0, -48]);
+  });
 });
