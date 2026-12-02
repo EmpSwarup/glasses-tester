@@ -165,5 +165,5 @@ glassess-tester/
    - Build `GlassesScene`, invisible depth `HeadOccluder`, `RoomEnvironment` lighting, and the 5 customizable 3D eyewear silhouettes with independent frame & lens PBR materials.
 4. **Phase 4 — Single-Page Glassmorphic UI & Controls *(Completed)***
    - Build the single-page studio layout (`ArStage` + right-side `ControlPanel`) with style picker, frame finish swatches, lens color/tint controls, compare toggle, and permission/empty states.
-5. **Phase 5 — Visual & Accessibility Verification**
+5. **Phase 5 — Visual & Accessibility Verification *(Completed)***
    - Test responsive desktop/mobile layouts, reduced-transparency/motion preferences, frame rate stability, and edge cases (head rotation occlusion, face exit/re-entry, camera denial).
