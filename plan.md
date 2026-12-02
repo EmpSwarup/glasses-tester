@@ -161,7 +161,7 @@ glassess-tester/
 2. **Phase 2 — Webcam & Local MediaPipe Face Tracking *(Completed)***
    - Stage MediaPipe WASM runtime and `face_landmarker.task` into `public/`.
    - Implement `useWebcam` and `useFaceTracker` with mirrored 6-DoF matrix decomposition and adaptive smoothing, plus unit check on `poseMath`.
-3. **Phase 3 — 3D Glasses Models, PBR Materials & Head Occlusion**
+3. **Phase 3 — 3D Glasses Models, PBR Materials & Head Occlusion *(Completed)***
    - Build `GlassesScene`, invisible depth `HeadOccluder`, `RoomEnvironment` lighting, and the 5 customizable 3D eyewear silhouettes with independent frame & lens PBR materials.
 4. **Phase 4 — Single-Page Glassmorphic UI & Controls**
    - Build the single-page studio layout (`ArStage` + right-side `ControlPanel`) with style picker, frame finish swatches, lens color/tint controls, compare toggle, and permission/empty states.
