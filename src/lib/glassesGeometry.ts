@@ -18,8 +18,11 @@ import type { GlassesStyleId } from "../types/glasses.ts";
 
 /** Canonical eyewear anchor [x, y, z] in MediaPipe head-space centimeters. */
 export const GLASSES_ANCHOR_CM: readonly [number, number, number] = [
-  0, 2.4, 6.48,
+  0, 2.32, 6.35,
 ];
+
+/** Proportion multiplier fitting canonical 14cm frames naturally onto real faces. */
+export const GLASSES_FIT_SCALE = 0.88;
 
 /** Natural downward pantoscopic tilt (radians) of eyeglasses on the face. */
 export const GLASSES_PANTOSCOPIC_TILT_RAD = -0.06;
