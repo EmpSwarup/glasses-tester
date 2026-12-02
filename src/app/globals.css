@@ -1,26 +1,167 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --bg-stage: #0b0d12;
+  --fg-primary: #f4f6fb;
+  --fg-secondary: #b5c0d4;
+  --fg-muted: #8895ad;
+  --accent-amber: #f0c674;
+  --accent-amber-soft: rgba(240, 198, 116, 0.18);
+  --glass-bg: rgba(14, 17, 24, 0.72);
+  --glass-pill-bg: rgba(16, 20, 29, 0.68);
+  --glass-border: rgba(255, 255, 255, 0.14);
+  --glass-highlight: rgba(255, 255, 255, 0.22);
+  --control-surface: rgba(255, 255, 255, 0.06);
+  --control-surface-hover: rgba(255, 255, 255, 0.1);
+  --control-surface-active: rgba(244, 246, 251, 0.15);
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
+  --color-background: var(--bg-stage);
+  --color-foreground: var(--fg-primary);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+* {
+  box-sizing: border-box;
+}
+
+::selection {
+  background: rgba(240, 198, 116, 0.32);
+  color: #f8fafc;
+}
+
+html,
+body {
+  height: 100%;
+  background: var(--bg-stage);
+  color: var(--fg-primary);
+  font-family: var(--font-geist-sans), system-ui, -apple-system, sans-serif;
+  color-scheme: dark;
+}
+
+/* Primary floating smoked-glass panel */
+.glass-panel {
+  background: var(--glass-bg);
+  backdrop-filter: blur(28px) saturate(185%);
+  -webkit-backdrop-filter: blur(28px) saturate(185%);
+  border: 1px solid var(--glass-border);
+  box-shadow:
+    0 24px 56px -12px rgba(0, 0, 0, 0.62),
+    inset 0 1px 0 0 var(--glass-highlight);
+}
+
+/* Lighter floating HUD pill over live video */
+.glass-pill {
+  background: var(--glass-pill-bg);
+  backdrop-filter: blur(20px) saturate(175%);
+  -webkit-backdrop-filter: blur(20px) saturate(175%);
+  border: 1px solid var(--glass-border);
+  box-shadow:
+    0 12px 28px -8px rgba(0, 0, 0, 0.5),
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.18);
+}
+
+/* Instant tactile feedback on pointer-down */
+.pressable {
+  transition:
+    transform 100ms ease-out,
+    background-color 150ms ease,
+    border-color 150ms ease;
+}
+
+.pressable:active:not(:disabled) {
+  transform: scale(0.97);
+}
+
+/* Accessible keyboard focus ring */
+:focus-visible {
+  outline: 2px solid var(--accent-amber);
+  outline-offset: 2px;
+}
+
+/* Subtle custom scrollbar inside control panel */
+.panel-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(181, 192, 212, 0.28) transparent;
+}
+
+.panel-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+
+.panel-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.panel-scroll::-webkit-scrollbar-thumb {
+  background-color: rgba(181, 192, 212, 0.28);
+  border-radius: 9999px;
+}
+
+/* Themed optical range input */
+input[type="range"].tint-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 6px;
+  border-radius: 9999px;
+  background: rgba(255, 255, 255, 0.14);
+  cursor: pointer;
+}
+
+input[type="range"].tint-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 9999px;
+  background: #f4f6fb;
+  border: 2px solid #0b0d12;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.45);
+  transition: transform 100ms ease-out;
+}
+
+input[type="range"].tint-slider::-webkit-slider-thumb:active {
+  transform: scale(0.92);
+}
+
+input[type="range"].tint-slider::-moz-range-thumb {
+  width: 18px;
+  height: 18px;
+  border-radius: 9999px;
+  background: #f4f6fb;
+  border: 2px solid #0b0d12;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.45);
+}
+
+/* Accessibility: Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .pressable,
+  .pressable:active:not(:disabled),
+  input[type="range"].tint-slider::-webkit-slider-thumb {
+    transition: none !important;
+    transform: none !important;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+/* Accessibility: Reduced transparency */
+@media (prefers-reduced-transparency: reduce) {
+  .glass-panel,
+  .glass-pill {
+    background: #121620;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
+}
+
+/* Accessibility: Increased contrast */
+@media (prefers-contrast: more) {
+  .glass-panel,
+  .glass-pill {
+    background: #0c0f16;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+    border-color: rgba(255, 255, 255, 0.55);
+  }
 }
