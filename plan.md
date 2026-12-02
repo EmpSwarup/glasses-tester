@@ -153,12 +153,12 @@ glassess-tester/
 
 ## 7. Implementation Roadmap
 
-1. **Phase 1 — Documentation & Project Initialization *(Current Step)***
+1. **Phase 1 — Documentation & Project Initialization *(Completed)***
    - Write `plan.md` and `README.md`.
    - Initialize Next.js (latest stable) with TypeScript and Tailwind CSS.
    - Install `@mediapipe/tasks-vision`, `three`, `@types/three`, `@react-three/fiber`, `@react-three/drei`, `motion`, `lucide-animated`, `@animateicons/react`, `@iconify/react` (`@iconify-json/line-md`, `@iconify-json/svg-spinners`), `@phosphor-icons/react`, and `lucide-react`.
    - Configure `next.config.ts` (`transpilePackages: ["three"]`) and verify clean production build.
-2. **Phase 2 — Webcam & Local MediaPipe Face Tracking**
+2. **Phase 2 — Webcam & Local MediaPipe Face Tracking *(Completed)***
    - Stage MediaPipe WASM runtime and `face_landmarker.task` into `public/`.
    - Implement `useWebcam` and `useFaceTracker` with mirrored 6-DoF matrix decomposition and adaptive smoothing, plus unit check on `poseMath`.
 3. **Phase 3 — 3D Glasses Models, PBR Materials & Head Occlusion**
