@@ -1,0 +1,21 @@
+{
+ "files": [
+  {
+   "words": 107,
+   "headings": [
+    "Camera could not be opened",
+    "Customize Eyewear",
+    "Frame Style",
+    "Frame Color",
+    "Lens Color"
+   ],
+   "findings": [],
+   "file": ".taste-skill/before/rendered.html",
+   "kind": "software"
+  }
+ ],
+ "cross": {
+  "heroes": [],
+  "shared": []
+ }
+}

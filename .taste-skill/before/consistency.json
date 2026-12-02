@@ -1,0 +1,1120 @@
+{
+ "page": "http://localhost:3000",
+ "url": "http://localhost:3000",
+ "at": "2026-12-02T11:16:58.788Z",
+ "out": "/home/empswarup/Documents/Projects/glassess-tester/.taste-skill/before",
+ "widths": [
+  {
+   "width": 1440,
+   "height": 900,
+   "screens": 1,
+   "held": 0,
+   "errors": [],
+   "findings": [
+    {
+     "check": "shader-lint",
+     "sev": "FAIL",
+     "sel": "chunks/node_modules_three_build_three_module_03rsyo66totzs.js",
+     "text": "common",
+     "stop": null,
+     "msg": "a shader uses \"common\" as a name (line 7: #include <common>): GLSL ES reserves it, so a strict GPU rejects the whole shader and the picture stays empty",
+     "fix": "rename it (flat, smooth, centroid, sample, patch, input, output, filter and the rest are GLSL ES reserved words)"
+    },
+    {
+     "check": "shader-lint",
+     "sev": "FAIL",
+     "sel": "chunks/node_modules_three_build_three_module_03rsyo66totzs.js",
+     "text": "gl_DrawID",
+     "stop": null,
+     "msg": "a shader uses \"gl_DrawID\" as a name (line 3: \\t#define gl_DrawID _gl_DrawID): GLSL ES reserves it, so a strict GPU rejects the whole shader and the picture stays empty",
+     "fix": "rename it (flat, smooth, centroid, sample, patch, input, output, filter and the rest are GLSL ES reserved words)"
+    },
+    {
+     "check": "shader-lint",
+     "sev": "FAIL",
+     "sel": "chunks/node_modules_three_build_three_module_03rsyo66totzs.js",
+     "text": "sampler3D",
+     "stop": null,
+     "msg": "a shader uses \"sampler3D\" as a name (line 2: uniform highp sampler3D probesSH[ NUM_LIGHT_PROBE_GRIDS ];): GLSL ES reserves it, so a strict GPU rejects the whole shader and the picture stays empty",
+     "fix": "rename it (flat, smooth, centroid, sample, patch, input, output, filter and the rest are GLSL ES reserved words)"
+    },
+    {
+     "check": "shader-lint",
+     "sev": "FAIL",
+     "sel": "chunks/node_modules_three_build_three_module_03rsyo66totzs.js",
+     "text": "sampler2DShadow",
+     "stop": null,
+     "msg": "a shader uses \"sampler2DShadow\" as a name (line 11: \\t\\t\\tuniform sampler2DShadow sunShadowMap[ NUM_SUN_LIGHT_SHADOWS ];): GLSL ES reserves it, so a strict GPU rejects the whole shader and the picture stays empty",
+     "fix": "rename it (flat, smooth, centroid, sample, patch, input, output, filter and the rest are GLSL ES reserved words)"
+    },
+    {
+     "check": "nav",
+     "sev": "FAIL",
+     "sel": "(the first screen)",
+     "text": "",
+     "stop": 0,
+     "msg": "no nav bar across the top of the first screen (a header with the brand, the section links and the main action)",
+     "fix": "make the nav one bar from the content's left edge to its right edge, with every link and action inside it"
+    },
+    {
+     "check": "no-visual",
+     "sev": "FAIL",
+     "sel": "main.relative.h-dvh > div.relative.h-full > video.absolute.inset-0",
+     "text": "",
+     "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+     "stop": 0,
+     "crop": "1440-01-no-visual.jpg",
+     "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits"
+    },
+    {
+     "check": "no-visual",
+     "sev": "FAIL",
+     "sel": "main.relative.h-dvh > div.relative.h-full > div.pointer-events-none.absolute:nth-of-type(2)",
+     "text": "Camera could not be opened",
+     "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+     "stop": 0,
+     "crop": "1440-02-no-visual.jpg",
+     "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits"
+    },
+    {
+     "check": "cta",
+     "sev": "FAIL",
+     "sel": "main.relative.h-dvh > div.relative.h-full > div.pointer-events-none.absolute:nth-of-type(1)",
+     "text": "",
+     "msg": "the hero has no button (the nav's does not count)",
+     "stop": 0,
+     "crop": "1440-03-cta.jpg",
+     "fix": "add the action: a button in the hero, one on every priced item, one in the closing section"
+    },
+    {
+     "check": "copy-headline",
+     "sev": "FAIL",
+     "sel": "div.relative.h-full > div.pointer-events-none.absolute:nth-of-type(2) > div.glass-panel.pointer-events-auto > h1.text-base.font-semibold",
+     "text": "Camera could not be opened",
+     "msg": "\"Camera could not be opened\" does not name what is sold (3d eyewear try on, eyewear, try, from flags); only the line under it does",
+     "stop": 0,
+     "crop": "1440-04-copy-headline.jpg",
+     "fix": "put the category noun in the h1 (and who it is for, or where), in 2 to 8 words"
+    },
+    {
+     "check": "copy-fact",
+     "sev": "FAIL",
+     "sel": "div.relative.h-full > div.pointer-events-none.absolute:nth-of-type(2) > div.glass-panel.pointer-events-auto > h1.text-base.font-semibold",
+     "text": "Camera could not be opened",
+     "msg": "the first screen holds no number, price, date, place, platform or genre",
+     "stop": 0,
+     "crop": "1440-05-copy-fact.jpg",
+     "fix": "put one hard fact from the brief on the first screen: a number, a price, a date, the place, the platforms it runs on or a game's genre; take it from the brief or remove the claim"
+    },
+    {
+     "check": "focus-visible",
+     "sev": "FAIL",
+     "sel": "script:nth-of-type(10) > nextjs-portal",
+     "text": "",
+     "stop": 2,
+     "msg": "Tab stop 24, nextjs-portal \"\": the focus lands on something you cannot see",
+     "crop": "1440-09-focus-visible.jpg",
+     "fix": "keep the kit's ring (system.css :focus-visible, 2px in --action, there at once); a control that hides itself shows on focus"
+    },
+    {
+     "check": "copy-buttons",
+     "sev": "WARN",
+     "sel": "div.relative.h-full > div.pointer-events-none.absolute:nth-of-type(2) > div.glass-panel.pointer-events-auto > button.pressable.mt-5",
+     "text": "Retry camera",
+     "msg": "\"Retry camera\" does not start with a verb (book, buy, try, start, get, see...)",
+     "stop": 0,
+     "crop": "1440-06-copy-buttons.jpg",
+     "fix": "label buttons with a verb and what the visitor gets (\"Book a room\", \"Start free trial\")"
+    },
+    {
+     "check": "hover",
+     "sev": "WARN",
+     "sel": "aside.glass-panel.panel-scroll > section:nth-of-type(1) > div.grid.grid-cols-1 > button.pressable.relative:nth-of-type(1)",
+     "text": "Wayfarer Bold sculpted acetate trapezoid",
+     "msg": "the outlined button (\"Wayfarer Bold sculpt\") looks the same hovered as at rest, while the filled button answers",
+     "stop": 0,
+     "crop": "1440-07-hover.jpg",
+     "fix": "give buttons and links a small answer to the pointer (the motion layer: a fill change, a drawn underline, an arrow that moves)"
+    },
+    {
+     "check": "effect-kind",
+     "sev": "WARN",
+     "sel": "(the page)",
+     "text": "",
+     "msg": "particle code or heavy canvas 2D drawing on a software page: check it is a deliberate scene",
+     "fix": "keep particles to the one big scene, or take them off",
+     "stop": null
+    },
+    {
+     "check": "moment-none",
+     "sev": "WARN",
+     "sel": "(the page)",
+     "text": "",
+     "msg": "a software page (--type) deals no moment: every kind carries one, two on a long page (moments.md)",
+     "fix": "deal one (moments.mjs pick --page software) and mount it in its own section",
+     "stop": null
+    },
+    {
+     "check": "skip-link",
+     "sev": "WARN",
+     "sel": "div.relative.h-full > div.pointer-events-none.absolute:nth-of-type(2) > div.glass-panel.pointer-events-auto > button.pressable.mt-5",
+     "text": "Retry camera",
+     "msg": "the first Tab stop is \"Retry camera\", not a skip link: a keyboard user tabs through the whole nav on every visit",
+     "stop": null,
+     "fix": "add the starter's skip link as the header's first child: <a class=\"skip-link\" href=\"#top\">Skip to content</a>"
+    },
+    {
+     "check": "share-meta",
+     "sev": "WARN",
+     "sel": "head",
+     "text": "",
+     "msg": "the head lacks og:title, og:description, og:image, twitter:card: a shared link shows no picture or title of its own",
+     "stop": null,
+     "fix": "copy the head block of starter.html: og tags, twitter:card, the icon and theme-color (references/system.md, Head)"
+    },
+    {
+     "check": "hero-screen",
+     "sev": "FAIL",
+     "sel": "main.relative.h-dvh > aside.glass-panel.panel-scroll > footer.mt-auto.pt-3",
+     "text": "Camera runs locally in your browser. Zer",
+     "msg": "78px of the next section shows on the first screen (from 822px on a 900px screen): nothing below the hero shows at load (SR-1)",
+     "fix": "end the hero at the fold so nothing of the next section shows at load (hero height: 100svh)",
+     "rule": "SR-1 T2",
+     "crop": "1440-rhythm-01-hero-screen.jpg"
+    },
+    {
+     "check": "section-height",
+     "sev": "FAIL",
+     "sel": "main.relative.h-dvh > aside.glass-panel.panel-scroll > footer.mt-auto.pt-3",
+     "text": "Camera runs locally in your browser. Zer",
+     "msg": "the section is 39px tall (0 screens), 861px short of one screen (900px): every section after the hero is one screen or two, 2px either way (SR-2)",
+     "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
+     "rule": "SR-2 T-height",
+     "crop": "1440-rhythm-02-section-height.jpg"
+    },
+    {
+     "check": "section-height",
+     "sev": "FAIL",
+     "sel": "main.relative.h-dvh > aside.glass-panel.panel-scroll > footer.mt-auto.pt-3",
+     "text": "Camera runs locally in your browser. Zer",
+     "msg": "the section starts at 822px, 78px above the screen grid (1 x 900px): sections start on whole screens (SR-2)",
+     "fix": "make every section above it exactly one or two screens tall, so this one starts on a whole screen",
+     "rule": "SR-2 T-grid",
+     "crop": "1440-rhythm-03-section-height.jpg"
+    },
+    {
+     "check": "section-height",
+     "sev": "FAIL",
+     "sel": "main.relative.h-dvh > aside.glass-panel.panel-scroll > footer.mt-auto.pt-3",
+     "text": "Camera runs locally in your browser. Zer",
+     "msg": "the section's content does not fit it: its lowest content ends 39px below its top, past -33px (the section less 72px of bottom padding) (SR-2)",
+     "fix": "fit the content above the section's bottom padding (--padb), or make it two screens (.g2) in two groups",
+     "rule": "SR-2 T-fit",
+     "crop": "1440-rhythm-04-section-height.jpg"
+    },
+    {
+     "check": "one-section",
+     "sev": "FAIL",
+     "sel": "main.relative.h-dvh > aside.glass-panel.panel-scroll > footer.mt-auto.pt-3",
+     "text": "Camera runs locally in your browser. Zer",
+     "msg": "the screen at scroll 0px (stride 0) shows 39px of section 2 beside section 1: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)",
+     "fix": "make each section exactly one screen or two, so a screen shows one section and no neighbour peeks",
+     "rule": "SR-4 T-views",
+     "crop": "1440-rhythm-05-one-section.jpg"
+    },
+    {
+     "check": "one-section",
+     "sev": "FAIL",
+     "sel": "main.relative.h-dvh > div.relative.h-full",
+     "text": "Glasses TesterCamera unavailableCamera c",
+     "msg": "a <div> sits directly in <main>: every part of <main> is a <section> (SR-4)",
+     "fix": "put every block of <main> in a <section>, and give a band its own section instead of a ground inside one",
+     "rule": "SR-4 T-dom",
+     "crop": "1440-rhythm-06-one-section.jpg"
+    },
+    {
+     "check": "one-section",
+     "sev": "FAIL",
+     "sel": "main.relative.h-dvh > aside.glass-panel.panel-scroll",
+     "text": "Customize EyewearResetFrame StyleWayfare",
+     "msg": "a <aside> sits directly in <main>: every part of <main> is a <section> (SR-4)",
+     "fix": "put every block of <main> in a <section>, and give a band its own section instead of a ground inside one",
+     "rule": "SR-4 T-dom",
+     "crop": "1440-rhythm-07-one-section.jpg"
+    },
+    {
+     "check": "container-edges",
+     "sev": "FAIL",
+     "sel": "main.relative.h-dvh > div.relative.h-full",
+     "text": "Glasses TesterCamera unavailableCamera c",
+     "msg": "the content of section 1 runs 20px from the left and 404px from the right (read from its outermost blocks: no .wrap): 20 and 404px are not one margin; the margin is 64-120px at 1440px (one container, equal margins, 2px either way) (SR-6)",
+     "fix": "use one container on every section and the nav (.wrap): one margin left and right, 64-120px on a desktop, 16-24px on a phone",
+     "rule": "SR-6 T1-margins",
+     "crop": "1440-rhythm-08-container-edges.jpg"
+    },
+    {
+     "check": "container-edges",
+     "sev": "FAIL",
+     "sel": "main.relative.h-dvh > div.relative.h-full",
+     "text": "Glasses TesterCamera unavailableCamera c",
+     "msg": "the section needs exactly one in-flow child .wrap (it has 0 in-flow children, 0 .wrap) (SR-6)",
+     "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+     "rule": "SR-6 T1-structure",
+     "crop": "1440-rhythm-09-container-edges.jpg"
+    },
+    {
+     "check": "container-edges",
+     "sev": "FAIL",
+     "sel": "main.relative.h-dvh > div.relative.h-full > div.pointer-events-none.absolute:nth-of-type(1)",
+     "text": "",
+     "msg": "a child of section 1 beside its .wrap is no valid background layer: not img, picture, video or canvas; z-index auto, not 0 (SR-6)",
+     "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+     "rule": "SR-6 T1-structure",
+     "crop": "1440-rhythm-10-container-edges.jpg"
+    },
+    {
+     "check": "container-edges",
+     "sev": "FAIL",
+     "sel": "main.relative.h-dvh > div.relative.h-full > header.pointer-events-none.absolute",
+     "text": "Glasses TesterCamera unavailable",
+     "msg": "a child of section 1 beside its .wrap is no valid background layer: not img, picture, video or canvas; does not span the screen from 0 to 1440px; z-index 20, not 0; a hero layer with neither alt nor aria-hidden=\"true\" (and 3 more like it: \"Camera could not be open\", \"Glasses TesterCamera una\", \"Camera runs locally in y\") (SR-6)",
+     "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+     "rule": "SR-6 T1-structure",
+     "crop": "1440-rhythm-11-container-edges.jpg"
+    },
+    {
+     "check": "container-edges",
+     "sev": "FAIL",
+     "sel": "main.relative.h-dvh > div.relative.h-full > div.pointer-events-none.absolute:nth-of-type(1)",
+     "text": "",
+     "msg": "a box runs 0-1440px, outside the container lines of section 1 at 20-1036px: full width is for background layers and grounds only (SR-6)",
+     "fix": "keep it inside the container lines (.wrap): full width is for background layers and grounds only",
+     "rule": "SR-6 T2-containment",
+     "crop": "1440-rhythm-12-container-edges.jpg"
+    },
+    {
+     "check": "container-edges",
+     "sev": "FAIL",
+     "sel": "main.relative.h-dvh > aside.glass-panel.panel-scroll > footer.mt-auto.pt-3 > div.flex.items-center",
+     "text": "Camera runs locally in your browser. Zer",
+     "msg": "a box runs 1063-1401px, outside the container lines of section 2 at 20-1036px: full width is for background layers and grounds only (and 1 more like it: \"Camera runs locally in y\") (SR-6)",
+     "fix": "keep it inside the container lines (.wrap): full width is for background layers and grounds only",
+     "rule": "SR-6 T2-containment",
+     "crop": "1440-rhythm-13-container-edges.jpg"
+    },
+    {
+     "check": "container-edges",
+     "sev": "FAIL",
+     "sel": "main.relative.h-dvh > div.relative.h-full > div.pointer-events-none.absolute:nth-of-type(2) > div.glass-panel.pointer-events-auto",
+     "text": "Camera could not be openedCamera permiss",
+     "msg": "the hero's box starts 290px right of the container's left, on no column line: the box starts on the container's left or a split line (x 453, 540, 627), ends on its right, or is centred (SR-6)",
+     "fix": "start the text on the container's left, or on the one split line every split shares",
+     "rule": "SR-6 T3-left-lines",
+     "crop": "1440-rhythm-14-container-edges.jpg"
+    },
+    {
+     "check": "container-edges",
+     "sev": "FAIL",
+     "sel": "main.relative.h-dvh > div.relative.h-full > div.pointer-events-none.absolute:nth-of-type(1)",
+     "text": "",
+     "msg": "a box over half the container wide runs 0-1440px, not on the container's lines at 20-1036px (SR-6)",
+     "fix": "run the picture or box from the container's left line to its right line, or put it in a row or a split",
+     "rule": "SR-6 T6-right-edges",
+     "crop": "1440-rhythm-15-container-edges.jpg"
+    },
+    {
+     "check": "row-lines",
+     "sev": "FAIL",
+     "sel": "aside.glass-panel.panel-scroll > footer.mt-auto.pt-3 > div.flex.items-center > span",
+     "text": "Camera runs locally in your browser. Zer",
+     "msg": "\"Camera runs locally in your brow\" ends at 1376px, past the container's right line at 1036px (SR-7)",
+     "fix": "end it at the container's right line",
+     "rule": "SR-7 T-right",
+     "crop": "1440-rhythm-16-row-lines.jpg"
+    }
+   ],
+   "glAsked": 2
+  },
+  {
+   "width": 1024,
+   "height": 768,
+   "screens": 1,
+   "held": 0,
+   "errors": [
+    "grid: page: TypeError: Cannot read properties of undefined (reading 'insideMoving')\n    at <anonymous>:1:13",
+    "stmt: page: TypeError: Cannot read properties of undefined (reading 'stmtSecs')\n    at <anonymous>:1:13",
+    "inside: page: TypeError: Cannot read properties of undefined (reading 'insideMoving')\n    at <anonymous>:1:13"
+   ],
+   "findings": [
+    {
+     "check": "nav",
+     "sev": "FAIL",
+     "sel": "(the first screen)",
+     "text": "",
+     "stop": 0,
+     "msg": "no nav bar across the top of the first screen (a header with the brand, the section links and the main action)",
+     "fix": "make the nav one bar from the content's left edge to its right edge, with every link and action inside it"
+    },
+    {
+     "check": "no-visual",
+     "sev": "FAIL",
+     "sel": "main.relative.h-dvh > div.relative.h-full > video.absolute.inset-0",
+     "text": "",
+     "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+     "stop": 0,
+     "crop": "1024-01-no-visual.jpg",
+     "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits"
+    },
+    {
+     "check": "no-visual",
+     "sev": "FAIL",
+     "sel": "main.relative.h-dvh > div.relative.h-full > div.pointer-events-none.absolute:nth-of-type(2)",
+     "text": "Camera could not be opened",
+     "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+     "stop": 0,
+     "crop": "1024-02-no-visual.jpg",
+     "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits"
+    },
+    {
+     "check": "cta",
+     "sev": "FAIL",
+     "sel": "main.relative.h-dvh > div.relative.h-full > div.pointer-events-none.absolute:nth-of-type(1)",
+     "text": "",
+     "msg": "the hero has no button (the nav's does not count)",
+     "stop": 0,
+     "crop": "1024-03-cta.jpg",
+     "fix": "add the action: a button in the hero, one on every priced item, one in the closing section"
+    }
+   ],
+   "glAsked": 0
+  },
+  {
+   "width": 820,
+   "height": 1180,
+   "screens": 1,
+   "held": 0,
+   "errors": [],
+   "findings": [
+    {
+     "check": "nav",
+     "sev": "FAIL",
+     "sel": "(the first screen)",
+     "text": "",
+     "stop": 0,
+     "msg": "no nav bar across the top of the first screen (a header with the brand, the section links and the main action)",
+     "fix": "make the nav one bar from the content's left edge to its right edge, with every link and action inside it"
+    },
+    {
+     "check": "cut-text",
+     "sev": "FAIL",
+     "sel": "section:nth-of-type(2) > div.grid.grid-cols-4 > button.pressable.group:nth-of-type(5) > span.w-full.text-center",
+     "text": "Rose",
+     "msg": "runs past the edge of its box main.relative.h-dvh > aside.glass-panel.panel-scroll (and 3 more like it: \"Cobalt\", \"Crimson\", \"Slate\")",
+     "stop": 0,
+     "crop": "820-01-cut-text.jpg",
+     "fix": "give the text room: no overflow clipping a line, no line past its box"
+    },
+    {
+     "check": "no-visual",
+     "sev": "FAIL",
+     "sel": "main.relative.h-dvh > div.relative.h-full > video.absolute.inset-0",
+     "text": "",
+     "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+     "stop": 0,
+     "crop": "820-02-no-visual.jpg",
+     "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits"
+    },
+    {
+     "check": "no-visual",
+     "sev": "FAIL",
+     "sel": "main.relative.h-dvh > div.relative.h-full > div.pointer-events-none.absolute:nth-of-type(2)",
+     "text": "Camera could not be opened",
+     "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+     "stop": 0,
+     "crop": "820-03-no-visual.jpg",
+     "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits"
+    },
+    {
+     "check": "cta",
+     "sev": "FAIL",
+     "sel": "main.relative.h-dvh > div.relative.h-full > div.pointer-events-none.absolute:nth-of-type(1)",
+     "text": "",
+     "msg": "the hero has no button (the nav's does not count)",
+     "stop": 0,
+     "crop": "820-04-cta.jpg",
+     "fix": "add the action: a button in the hero, one on every priced item, one in the closing section"
+    },
+    {
+     "check": "section-height",
+     "sev": "FAIL",
+     "sel": "main.relative.h-dvh > aside.glass-panel.panel-scroll > footer.mt-auto.pt-3",
+     "text": "Camera runs locally in your browser. Zer",
+     "msg": "the section is 39px tall (0 screens), 1141px short of one screen (1180px): every section after the hero is one screen or two, 2px either way (SR-2)",
+     "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
+     "rule": "SR-2 T-height"
+    },
+    {
+     "check": "section-height",
+     "sev": "FAIL",
+     "sel": "main.relative.h-dvh > aside.glass-panel.panel-scroll > footer.mt-auto.pt-3",
+     "text": "Camera runs locally in your browser. Zer",
+     "msg": "the section starts at 1453px, 273px below the screen grid (1 x 1180px): sections start on whole screens (SR-2)",
+     "fix": "make every section above it exactly one or two screens tall, so this one starts on a whole screen",
+     "rule": "SR-2 T-grid",
+     "crop": "820-rhythm-01-section-height.jpg"
+    },
+    {
+     "check": "one-section",
+     "sev": "FAIL",
+     "sel": "main.relative.h-dvh > div.relative.h-full",
+     "text": "Glasses TesterCamera unavailableCamera c",
+     "msg": "a <div> sits directly in <main>: every part of <main> is a <section> (SR-4)",
+     "fix": "put every block of <main> in a <section>, and give a band its own section instead of a ground inside one",
+     "rule": "SR-4 T-dom",
+     "crop": "820-rhythm-02-one-section.jpg"
+    },
+    {
+     "check": "one-section",
+     "sev": "FAIL",
+     "sel": "main.relative.h-dvh > aside.glass-panel.panel-scroll",
+     "text": "Customize EyewearResetFrame StyleWayfare",
+     "msg": "a <aside> sits directly in <main>: every part of <main> is a <section> (SR-4)",
+     "fix": "put every block of <main> in a <section>, and give a band its own section instead of a ground inside one",
+     "rule": "SR-4 T-dom",
+     "crop": "820-rhythm-03-one-section.jpg"
+    },
+    {
+     "check": "container-edges",
+     "sev": "FAIL",
+     "sel": "main.relative.h-dvh > div.relative.h-full",
+     "text": "Glasses TesterCamera unavailableCamera c",
+     "msg": "the content of section 1 runs 20px from the left and 186px from the right (read from its outermost blocks: no .wrap): 20 and 186px are not one margin; the margin is 64-120px at 820px (one container, equal margins, 2px either way) (SR-6)",
+     "fix": "use one container on every section and the nav (.wrap): one margin left and right, 64-120px on a desktop, 16-24px on a phone",
+     "rule": "SR-6 T1-margins",
+     "crop": "820-rhythm-04-container-edges.jpg"
+    },
+    {
+     "check": "container-edges",
+     "sev": "FAIL",
+     "sel": "main.relative.h-dvh > div.relative.h-full",
+     "text": "Glasses TesterCamera unavailableCamera c",
+     "msg": "the section needs exactly one in-flow child .wrap (it has 0 in-flow children, 0 .wrap) (SR-6)",
+     "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+     "rule": "SR-6 T1-structure",
+     "crop": "820-rhythm-05-container-edges.jpg"
+    },
+    {
+     "check": "container-edges",
+     "sev": "FAIL",
+     "sel": "main.relative.h-dvh > div.relative.h-full > div.pointer-events-none.absolute:nth-of-type(1)",
+     "text": "",
+     "msg": "a child of section 1 beside its .wrap is no valid background layer: not img, picture, video or canvas; z-index auto, not 0 (SR-6)",
+     "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+     "rule": "SR-6 T1-structure",
+     "crop": "820-rhythm-06-container-edges.jpg"
+    },
+    {
+     "check": "container-edges",
+     "sev": "FAIL",
+     "sel": "main.relative.h-dvh > div.relative.h-full > header.pointer-events-none.absolute",
+     "text": "Glasses TesterCamera unavailable",
+     "msg": "a child of section 1 beside its .wrap is no valid background layer: not img, picture, video or canvas; does not span the screen from 0 to 820px; z-index 20, not 0; a hero layer with neither alt nor aria-hidden=\"true\" (and 3 more like it: \"Camera could not be open\", \"Glasses TesterCamera una\", \"Camera runs locally in y\") (SR-6)",
+     "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+     "rule": "SR-6 T1-structure",
+     "crop": "820-rhythm-07-container-edges.jpg"
+    },
+    {
+     "check": "container-edges",
+     "sev": "FAIL",
+     "sel": "main.relative.h-dvh > div.relative.h-full > div.pointer-events-none.absolute:nth-of-type(1)",
+     "text": "",
+     "msg": "a box runs 0-820px, outside the container lines of section 1 at 20-634px: full width is for background layers and grounds only (SR-6)",
+     "fix": "keep it inside the container lines (.wrap): full width is for background layers and grounds only",
+     "rule": "SR-6 T2-containment",
+     "crop": "820-rhythm-08-container-edges.jpg"
+    },
+    {
+     "check": "container-edges",
+     "sev": "FAIL",
+     "sel": "main.relative.h-dvh > div.relative.h-full > div.pointer-events-none.absolute:nth-of-type(1)",
+     "text": "",
+     "msg": "a box over half the container wide runs 0-820px, not on the container's lines at 20-634px (SR-6)",
+     "fix": "run the picture or box from the container's left line to its right line, or put it in a row or a split",
+     "rule": "SR-6 T6-right-edges",
+     "crop": "820-rhythm-09-container-edges.jpg"
+    },
+    {
+     "check": "container-edges",
+     "sev": "FAIL",
+     "sel": "main.relative.h-dvh > div.relative.h-full > div.pointer-events-none.absolute:nth-of-type(2) > div.glass-panel.pointer-events-auto",
+     "text": "Camera could not be openedCamera permiss",
+     "msg": "a box over half the container wide runs 186-634px, not on the container's lines at 20-634px (SR-6)",
+     "fix": "run the picture or box from the container's left line to its right line, or put it in a row or a split",
+     "rule": "SR-6 T6-right-edges",
+     "crop": "820-rhythm-10-container-edges.jpg"
+    }
+   ],
+   "glAsked": 2
+  },
+  {
+   "width": 768,
+   "height": 1024,
+   "screens": 1,
+   "held": 0,
+   "errors": [],
+   "findings": [
+    {
+     "check": "nav",
+     "sev": "FAIL",
+     "sel": "(the first screen)",
+     "text": "",
+     "stop": 0,
+     "msg": "no nav bar across the top of the first screen (a header with the brand, the section links and the main action)",
+     "fix": "make the nav one bar from the content's left edge to its right edge, with every link and action inside it"
+    },
+    {
+     "check": "no-visual",
+     "sev": "FAIL",
+     "sel": "main.relative.h-dvh > div.relative.h-full > video.absolute.inset-0",
+     "text": "",
+     "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+     "stop": 0,
+     "crop": "768-01-no-visual.jpg",
+     "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits"
+    },
+    {
+     "check": "no-visual",
+     "sev": "FAIL",
+     "sel": "main.relative.h-dvh > div.relative.h-full > div.pointer-events-none.absolute:nth-of-type(2)",
+     "text": "Camera could not be opened",
+     "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+     "stop": 0,
+     "crop": "768-02-no-visual.jpg",
+     "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits"
+    },
+    {
+     "check": "cta",
+     "sev": "FAIL",
+     "sel": "main.relative.h-dvh > div.relative.h-full > div.pointer-events-none.absolute:nth-of-type(1)",
+     "text": "",
+     "msg": "the hero has no button (the nav's does not count)",
+     "stop": 0,
+     "crop": "768-03-cta.jpg",
+     "fix": "add the action: a button in the hero, one on every priced item, one in the closing section"
+    },
+    {
+     "check": "section-height",
+     "sev": "FAIL",
+     "sel": "main.relative.h-dvh > aside.glass-panel.panel-scroll > footer.mt-auto.pt-3",
+     "text": "Camera runs locally in your browser. Zer",
+     "msg": "the section is 39px tall (0 screens), 985px short of one screen (1024px): every section after the hero is one screen or two, 2px either way (SR-2)",
+     "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
+     "rule": "SR-2 T-height"
+    },
+    {
+     "check": "section-height",
+     "sev": "FAIL",
+     "sel": "main.relative.h-dvh > aside.glass-panel.panel-scroll > footer.mt-auto.pt-3",
+     "text": "Camera runs locally in your browser. Zer",
+     "msg": "the section starts at 1364px, 340px below the screen grid (1 x 1024px): sections start on whole screens (SR-2)",
+     "fix": "make every section above it exactly one or two screens tall, so this one starts on a whole screen",
+     "rule": "SR-2 T-grid",
+     "crop": "768-rhythm-01-section-height.jpg"
+    },
+    {
+     "check": "one-section",
+     "sev": "FAIL",
+     "sel": "main.relative.h-dvh > div.relative.h-full",
+     "text": "Glasses TesterCamera unavailableCamera c",
+     "msg": "a <div> sits directly in <main>: every part of <main> is a <section> (SR-4)",
+     "fix": "put every block of <main> in a <section>, and give a band its own section instead of a ground inside one",
+     "rule": "SR-4 T-dom",
+     "crop": "768-rhythm-02-one-section.jpg"
+    },
+    {
+     "check": "one-section",
+     "sev": "FAIL",
+     "sel": "main.relative.h-dvh > aside.glass-panel.panel-scroll",
+     "text": "Customize EyewearResetFrame StyleWayfare",
+     "msg": "a <aside> sits directly in <main>: every part of <main> is a <section> (SR-4)",
+     "fix": "put every block of <main> in a <section>, and give a band its own section instead of a ground inside one",
+     "rule": "SR-4 T-dom",
+     "crop": "768-rhythm-03-one-section.jpg"
+    },
+    {
+     "check": "container-edges",
+     "sev": "FAIL",
+     "sel": "main.relative.h-dvh > div.relative.h-full",
+     "text": "Glasses TesterCamera unavailableCamera c",
+     "msg": "the content of section 1 runs 20px from the left and 160px from the right (read from its outermost blocks: no .wrap): 20 and 160px are not one margin; the margin is 64-120px at 768px (one container, equal margins, 2px either way) (SR-6)",
+     "fix": "use one container on every section and the nav (.wrap): one margin left and right, 64-120px on a desktop, 16-24px on a phone",
+     "rule": "SR-6 T1-margins",
+     "crop": "768-rhythm-04-container-edges.jpg"
+    },
+    {
+     "check": "container-edges",
+     "sev": "FAIL",
+     "sel": "main.relative.h-dvh > div.relative.h-full",
+     "text": "Glasses TesterCamera unavailableCamera c",
+     "msg": "the section needs exactly one in-flow child .wrap (it has 0 in-flow children, 0 .wrap) (SR-6)",
+     "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+     "rule": "SR-6 T1-structure",
+     "crop": "768-rhythm-05-container-edges.jpg"
+    },
+    {
+     "check": "container-edges",
+     "sev": "FAIL",
+     "sel": "main.relative.h-dvh > div.relative.h-full > div.pointer-events-none.absolute:nth-of-type(1)",
+     "text": "",
+     "msg": "a child of section 1 beside its .wrap is no valid background layer: not img, picture, video or canvas; z-index auto, not 0 (SR-6)",
+     "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+     "rule": "SR-6 T1-structure",
+     "crop": "768-rhythm-06-container-edges.jpg"
+    },
+    {
+     "check": "container-edges",
+     "sev": "FAIL",
+     "sel": "main.relative.h-dvh > div.relative.h-full > header.pointer-events-none.absolute",
+     "text": "Glasses TesterCamera unavailable",
+     "msg": "a child of section 1 beside its .wrap is no valid background layer: not img, picture, video or canvas; does not span the screen from 0 to 768px; z-index 20, not 0; a hero layer with neither alt nor aria-hidden=\"true\" (and 3 more like it: \"Camera could not be open\", \"Glasses TesterCamera una\", \"Camera runs locally in y\") (SR-6)",
+     "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+     "rule": "SR-6 T1-structure",
+     "crop": "768-rhythm-07-container-edges.jpg"
+    },
+    {
+     "check": "container-edges",
+     "sev": "FAIL",
+     "sel": "main.relative.h-dvh > div.relative.h-full > div.pointer-events-none.absolute:nth-of-type(1)",
+     "text": "",
+     "msg": "a box runs 0-768px, outside the container lines of section 1 at 20-608px: full width is for background layers and grounds only (SR-6)",
+     "fix": "keep it inside the container lines (.wrap): full width is for background layers and grounds only",
+     "rule": "SR-6 T2-containment",
+     "crop": "768-rhythm-08-container-edges.jpg"
+    },
+    {
+     "check": "container-edges",
+     "sev": "FAIL",
+     "sel": "div.relative.h-full > header.pointer-events-none.absolute > div.glass-pill.pointer-events-auto > span.text-sm.font-semibold",
+     "text": "Glasses Tester",
+     "msg": "1 text block starts on a left line at x 65, 45px from the container's left: text starts on the container's left, or on one split line (x 275, 326, 377) (SR-6)",
+     "fix": "start the text on the container's left, or on the one split line every split shares",
+     "rule": "SR-6 T3-left-lines",
+     "crop": "768-rhythm-09-container-edges.jpg"
+    },
+    {
+     "check": "container-edges",
+     "sev": "FAIL",
+     "sel": "main.relative.h-dvh > div.relative.h-full > header.pointer-events-none.absolute > div.glass-pill.pointer-events-auto",
+     "text": "Glasses TesterCamera unavailable",
+     "msg": "a box over half the container wide runs 20-321px, not on the container's lines at 20-608px (SR-6)",
+     "fix": "run the picture or box from the container's left line to its right line, or put it in a row or a split",
+     "rule": "SR-6 T6-right-edges",
+     "crop": "768-rhythm-10-container-edges.jpg"
+    },
+    {
+     "check": "container-edges",
+     "sev": "FAIL",
+     "sel": "main.relative.h-dvh > div.relative.h-full > div.pointer-events-none.absolute:nth-of-type(1)",
+     "text": "",
+     "msg": "a box over half the container wide runs 0-768px, not on the container's lines at 20-608px (and 1 more like it: \"Camera could not be open\") (SR-6)",
+     "fix": "run the picture or box from the container's left line to its right line, or put it in a row or a split",
+     "rule": "SR-6 T6-right-edges",
+     "crop": "768-rhythm-11-container-edges.jpg"
+    }
+   ],
+   "glAsked": 2
+  },
+  {
+   "width": 390,
+   "height": 844,
+   "screens": 1,
+   "held": 0,
+   "errors": [],
+   "findings": [
+    {
+     "check": "nav",
+     "sev": "FAIL",
+     "sel": "(the first screen)",
+     "text": "",
+     "stop": 0,
+     "msg": "no nav bar across the top of the first screen (a header with the brand, the section links and the main action)",
+     "fix": "make the nav one bar from the content's left edge to its right edge, with every link and action inside it"
+    },
+    {
+     "check": "no-visual",
+     "sev": "FAIL",
+     "sel": "main.relative.h-dvh > div.relative.h-full > video.absolute.inset-0",
+     "text": "",
+     "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+     "stop": 0,
+     "crop": "390-01-no-visual.jpg",
+     "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits"
+    },
+    {
+     "check": "no-visual",
+     "sev": "FAIL",
+     "sel": "main.relative.h-dvh > div.relative.h-full > div.pointer-events-none.absolute:nth-of-type(2)",
+     "text": "Camera could not be opened",
+     "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+     "stop": 0,
+     "crop": "390-02-no-visual.jpg",
+     "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits"
+    },
+    {
+     "check": "cta",
+     "sev": "FAIL",
+     "sel": "main.relative.h-dvh > div.relative.h-full > div.pointer-events-none.absolute:nth-of-type(1)",
+     "text": "",
+     "msg": "the hero has no button (the nav's does not count)",
+     "stop": 0,
+     "crop": "390-03-cta.jpg",
+     "fix": "add the action: a button in the hero, one on every priced item, one in the closing section"
+    },
+    {
+     "check": "contrast",
+     "sev": "FAIL",
+     "sel": "div.grid.grid-cols-1 > button.pressable.relative:nth-of-type(5) > span.relative.z-10:nth-of-type(2) > span.block.text-sm",
+     "text": "Rimless Hex",
+     "stop": 0,
+     "msg": "body text over a picture reads at 2.9:1 at its worst tenth (needs 4.5:1), on a busy ground (and 1 more like it: \"Floating geometric lense\")",
+     "crop": "390-04-contrast.jpg",
+     "fix": "put the text on a calm part of the picture, or on a solid panel"
+    },
+    {
+     "check": "tap-size",
+     "sev": "WARN",
+     "sel": "div.relative.h-full > div.pointer-events-none.absolute:nth-of-type(2) > div.glass-panel.pointer-events-auto > button.pressable.mt-5",
+     "text": "Retry camera",
+     "msg": "a 131x32px tap target: under the 44px a phone needs",
+     "stop": 0,
+     "crop": "390-05-tap-size.jpg",
+     "fix": "make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box"
+    },
+    {
+     "check": "section-height",
+     "sev": "FAIL",
+     "sel": "main.relative.h-dvh > aside.glass-panel.panel-scroll > footer.mt-auto.pt-3",
+     "text": "Camera runs locally in your browser. Zer",
+     "msg": "the section is 39px tall (0 screens), 805px short of one screen (844px): every section after the hero is one screen or two, 2px either way (SR-2)",
+     "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
+     "rule": "SR-2 T-height"
+    },
+    {
+     "check": "section-height",
+     "sev": "FAIL",
+     "sel": "main.relative.h-dvh > aside.glass-panel.panel-scroll > footer.mt-auto.pt-3",
+     "text": "Camera runs locally in your browser. Zer",
+     "msg": "the section starts at 1262px, 418px below the screen grid (1 x 844px): sections start on whole screens (SR-2)",
+     "fix": "make every section above it exactly one or two screens tall, so this one starts on a whole screen",
+     "rule": "SR-2 T-grid",
+     "crop": "390-rhythm-01-section-height.jpg"
+    },
+    {
+     "check": "one-section",
+     "sev": "FAIL",
+     "sel": "main.relative.h-dvh > div.relative.h-full",
+     "text": "Glasses TesterCamera unavailableCamera c",
+     "msg": "a <div> sits directly in <main>: every part of <main> is a <section> (SR-4)",
+     "fix": "put every block of <main> in a <section>, and give a band its own section instead of a ground inside one",
+     "rule": "SR-4 T-dom",
+     "crop": "390-rhythm-02-one-section.jpg"
+    },
+    {
+     "check": "one-section",
+     "sev": "FAIL",
+     "sel": "main.relative.h-dvh > aside.glass-panel.panel-scroll",
+     "text": "Customize EyewearResetFrame StyleWayfare",
+     "msg": "a <aside> sits directly in <main>: every part of <main> is a <section> (SR-4)",
+     "fix": "put every block of <main> in a <section>, and give a band its own section instead of a ground inside one",
+     "rule": "SR-4 T-dom",
+     "crop": "390-rhythm-03-one-section.jpg"
+    },
+    {
+     "check": "one-section",
+     "sev": "FAIL",
+     "sel": "main.relative.h-dvh > div.relative.h-full > div.pointer-events-none.absolute:nth-of-type(2) > div.glass-panel.pointer-events-auto",
+     "text": "Camera could not be openedCamera permiss",
+     "msg": "a band: a box 88% of the section wide on a ground of its own that holds the heading or the intro: the section's own ground is the band (SR-4)",
+     "fix": "put every block of <main> in a <section>, and give a band its own section instead of a ground inside one",
+     "rule": "SR-4 T-dom",
+     "crop": "390-rhythm-04-one-section.jpg"
+    },
+    {
+     "check": "container-edges",
+     "sev": "FAIL",
+     "sel": "main.relative.h-dvh > div.relative.h-full",
+     "text": "Glasses TesterCamera unavailableCamera c",
+     "msg": "the section needs exactly one in-flow child .wrap (it has 0 in-flow children, 0 .wrap) (SR-6)",
+     "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+     "rule": "SR-6 T1-structure",
+     "crop": "390-rhythm-05-container-edges.jpg"
+    },
+    {
+     "check": "container-edges",
+     "sev": "FAIL",
+     "sel": "main.relative.h-dvh > div.relative.h-full > div.pointer-events-none.absolute:nth-of-type(1)",
+     "text": "",
+     "msg": "a child of section 1 beside its .wrap is no valid background layer: not img, picture, video or canvas; z-index auto, not 0 (SR-6)",
+     "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+     "rule": "SR-6 T1-structure",
+     "crop": "390-rhythm-06-container-edges.jpg"
+    },
+    {
+     "check": "container-edges",
+     "sev": "FAIL",
+     "sel": "main.relative.h-dvh > div.relative.h-full > header.pointer-events-none.absolute",
+     "text": "Glasses TesterCamera unavailable",
+     "msg": "a child of section 1 beside its .wrap is no valid background layer: not img, picture, video or canvas; does not span the screen from 0 to 390px; z-index 20, not 0; a hero layer with neither alt nor aria-hidden=\"true\" (and 3 more like it: \"Camera could not be open\", \"Glasses TesterCamera una\", \"Camera runs locally in y\") (SR-6)",
+     "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+     "rule": "SR-6 T1-structure",
+     "crop": "390-rhythm-07-container-edges.jpg"
+    },
+    {
+     "check": "container-edges",
+     "sev": "FAIL",
+     "sel": "main.relative.h-dvh > div.relative.h-full > div.pointer-events-none.absolute:nth-of-type(1)",
+     "text": "",
+     "msg": "a box runs 0-390px, outside the container lines of section 1 at 16-374px: full width is for background layers and grounds only (SR-6)",
+     "fix": "keep it inside the container lines (.wrap): full width is for background layers and grounds only",
+     "rule": "SR-6 T2-containment",
+     "crop": "390-rhythm-08-container-edges.jpg"
+    },
+    {
+     "check": "container-edges",
+     "sev": "FAIL",
+     "sel": "div.relative.h-full > header.pointer-events-none.absolute > div.glass-pill.pointer-events-auto > span.text-sm.font-semibold",
+     "text": "Glasses Tester",
+     "msg": "1 text block starts on a left line at x 61, 45px from the container's left: text starts on the container's left, or on one split line (x 175, 207, 239) (SR-6)",
+     "fix": "start the text on the container's left, or on the one split line every split shares",
+     "rule": "SR-6 T3-left-lines",
+     "crop": "390-rhythm-09-container-edges.jpg"
+    },
+    {
+     "check": "container-edges",
+     "sev": "FAIL",
+     "sel": "main.relative.h-dvh > div.relative.h-full > header.pointer-events-none.absolute > div.glass-pill.pointer-events-auto",
+     "text": "Glasses TesterCamera unavailable",
+     "msg": "a box over half the container wide runs 16-317px, not on the container's lines at 16-374px (SR-6)",
+     "fix": "run the picture or box from the container's left line to its right line, or put it in a row or a split",
+     "rule": "SR-6 T6-right-edges",
+     "crop": "390-rhythm-10-container-edges.jpg"
+    },
+    {
+     "check": "container-edges",
+     "sev": "FAIL",
+     "sel": "main.relative.h-dvh > div.relative.h-full > div.pointer-events-none.absolute:nth-of-type(1)",
+     "text": "",
+     "msg": "a box over half the container wide runs 0-390px, not on the container's lines at 16-374px (SR-6)",
+     "fix": "run the picture or box from the container's left line to its right line, or put it in a row or a split",
+     "rule": "SR-6 T6-right-edges",
+     "crop": "390-rhythm-11-container-edges.jpg"
+    },
+    {
+     "check": "container-edges",
+     "sev": "FAIL",
+     "sel": "main.relative.h-dvh > div.relative.h-full > div.pointer-events-none.absolute:nth-of-type(2) > div.glass-panel.pointer-events-auto",
+     "text": "Camera could not be openedCamera permiss",
+     "msg": "a box over half the container wide runs 24-366px, not on the container's lines at 16-374px (SR-6)",
+     "fix": "run the picture or box from the container's left line to its right line, or put it in a row or a split",
+     "rule": "SR-6 T6-right-edges",
+     "crop": "390-rhythm-12-container-edges.jpg"
+    }
+   ],
+   "glAsked": 2
+  }
+ ],
+ "shaders": 135,
+ "glFallback": {
+  "hosts": 0,
+  "asked": 2,
+  "empty": 0
+ },
+ "reduced": {
+  "screens": 1,
+  "notRead": 0
+ },
+ "hidden": {
+  "screens": 2
+ },
+ "slow": {
+  "stops": 1,
+  "late": 0
+ },
+ "sweep": {
+  "widths": [
+   1280,
+   1152,
+   896
+  ],
+  "errors": [],
+  "findings": []
+ },
+ "narrow": {
+  "width": 320,
+  "height": 640,
+  "errors": [],
+  "findings": [
+   {
+    "check": "tap-size",
+    "sev": "WARN",
+    "sel": "div.relative.h-full > div.pointer-events-none.absolute:nth-of-type(2) > div.glass-panel.pointer-events-auto > button.pressable.mt-5",
+    "text": "Retry camera",
+    "msg": "a 131x32px tap target: under the 44px a phone needs",
+    "crop": "narrow-320-01-tap-size.jpg",
+    "width": 320,
+    "fix": "make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box"
+   }
+  ]
+ },
+ "counts": {
+  "FAIL": 81,
+  "WARN": 8
+ },
+ "checks": {
+  "assets": "PASS",
+  "shader-lint": "FAIL",
+  "gl-fallback": "PASS",
+  "empty-visual": "PASS",
+  "hero-fill": "PASS",
+  "flush": "PASS",
+  "placeholder": "PASS",
+  "sample-label": "PASS",
+  "caption": "PASS",
+  "credit-wall": "PASS",
+  "nav": "FAIL",
+  "nav-covers": "PASS",
+  "spill": "PASS",
+  "off-viewport": "PASS",
+  "fold-card": "PASS",
+  "hover-spill": "PASS",
+  "overlap-text": "PASS",
+  "collide": "PASS",
+  "tap-size": "WARN",
+  "row-gap": "PASS",
+  "cut-text": "FAIL",
+  "fold-cut": "PASS",
+  "marquee": "PASS",
+  "scroll-linked": "PASS",
+  "scroll-reveal": "PASS",
+  "pinned": "PASS",
+  "loop-pause": "PASS",
+  "reduced-motion": "PASS",
+  "hidden-content": "PASS",
+  "webgl": "PASS",
+  "no-visual": "FAIL",
+  "text-only": "PASS",
+  "card-visual": "PASS",
+  "hidden-visual": "PASS",
+  "card-family": "PASS",
+  "card-layout": "PASS",
+  "nesting": "PASS",
+  "effect-repeat": "PASS",
+  "ui-fit": "PASS",
+  "ui-centre": "PASS",
+  "dark-ground": "PASS",
+  "button-styles": "PASS",
+  "button-shape": "PASS",
+  "same-action": "PASS",
+  "button-picture": "PASS",
+  "cta": "FAIL",
+  "pricing-tiers": "PASS",
+  "copy-headline": "FAIL",
+  "copy-fact": "FAIL",
+  "copy-headings": "PASS",
+  "copy-buttons": "WARN",
+  "copy-actions": "PASS",
+  "heading-scale": "PASS",
+  "stagger": "PASS",
+  "top-stagger": "PASS",
+  "off-grid": "PASS",
+  "col-edge": "PASS",
+  "right-edge": "PASS",
+  "centre-axis": "PASS",
+  "tilt": "PASS",
+  "contrast": "FAIL",
+  "text-contrast": "PASS",
+  "body-size": "PASS",
+  "busy-ground": "PASS",
+  "section-gaps": "PASS",
+  "proximity": "PASS",
+  "hole": "PASS",
+  "links": "PASS",
+  "forms": "PASS",
+  "photo-upscale": "PASS",
+  "photo-set": "PASS",
+  "photo-credit": "PASS",
+  "nav-family": "PASS",
+  "nav-labels": "PASS",
+  "link-styles": "PASS",
+  "heading-align": "PASS",
+  "label-centre": "PASS",
+  "fake-button": "PASS",
+  "stranded-action": "PASS",
+  "orphan": "PASS",
+  "unit-break": "PASS",
+  "tab-wrap": "PASS",
+  "effects-fit": "PASS",
+  "fade-cut": "PASS",
+  "photo-weight": "PASS",
+  "copy-length": "PASS",
+  "nav-current": "PASS",
+  "progress-bar": "PASS",
+  "photo-repeat": "PASS",
+  "button-contrast": "PASS",
+  "photo-print": "PASS",
+  "grounds": "PASS",
+  "split-align": "PASS",
+  "fact-agree": "PASS",
+  "fold-action": "PASS",
+  "action-count": "PASS",
+  "one-screen": "PASS",
+  "hover": "WARN",
+  "hover-move": "PASS",
+  "product-shown": "PASS",
+  "same-object": "PASS",
+  "font-load": "PASS",
+  "visual-caption": "PASS",
+  "visual-empty": "PASS",
+  "effect-kind": "WARN",
+  "hero-enter": "PASS",
+  "moment-none": "WARN",
+  "street-number": "PASS",
+  "postcode": "PASS",
+  "coordinates": "PASS",
+  "company-number": "PASS",
+  "phone-number": "PASS",
+  "hero-screen": "FAIL",
+  "section-height": "FAIL",
+  "section-air": "PASS",
+  "one-section": "FAIL",
+  "one-heading": "PASS",
+  "container-edges": "FAIL",
+  "row-lines": "FAIL",
+  "split-pair": "PASS",
+  "motion-layer": "PASS",
+  "count-text": "PASS",
+  "loop-cycle": "PASS",
+  "section-tile": "PASS",
+  "empty-area": "PASS",
+  "a11y-name": "PASS",
+  "img-alt": "PASS",
+  "field-label": "PASS",
+  "heading-order": "PASS",
+  "tabindex": "PASS",
+  "focus-ring": "PASS",
+  "focus-visible": "FAIL",
+  "focus-hidden": "PASS",
+  "skip-link": "WARN",
+  "menu-toggle": "PASS",
+  "lang": "PASS",
+  "page-meta": "PASS",
+  "share-meta": "WARN",
+  "action-repeat": "PASS",
+  "map-link": "PASS",
+  "open-now": "PASS",
+  "assumed": "PASS",
+  "run-on": "PASS",
+  "form-fields": "PASS",
+  "form-send": "PASS"
+ }
+}

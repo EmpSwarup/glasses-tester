@@ -1,0 +1,292 @@
+{
+ "page": "http://localhost:3000",
+ "partial": false,
+ "results": [
+  {
+   "w": 1440,
+   "rows": [
+    {
+     "name": "host CPU load (before/after)",
+     "value": "72/76 %",
+     "verdict": "WARN",
+     "note": "busy host: timing verdicts capped at WARN, rerun when idle"
+    },
+    {
+     "name": "total transfer",
+     "value": "17515.2 KiB",
+     "verdict": "FAIL",
+     "note": "html 10.3K  css 9K  js 1895.6K  font 79.7K  other 15520.7K"
+    },
+    {
+     "name": "requests",
+     "value": 42,
+     "verdict": "PASS",
+     "note": "36 by load"
+    },
+    {
+     "name": "images bytes",
+     "value": "0 KiB",
+     "verdict": "PASS",
+     "note": "0 files"
+    },
+    {
+     "name": "JS parsed",
+     "value": "11844.1 KiB",
+     "verdict": "FAIL",
+     "note": "28 files, 1895.6K gz"
+    },
+    {
+     "name": "CSS",
+     "value": "9 KiB",
+     "verdict": "PASS",
+     "note": "1 files"
+    },
+    {
+     "name": "font families",
+     "value": 3,
+     "verdict": "WARN",
+     "note": "Geist, Geist Mono, __nextjs-Geist"
+    },
+    {
+     "name": "font files",
+     "value": 3,
+     "verdict": "PASS",
+     "note": "79.7K"
+    },
+    {
+     "name": "font bytes",
+     "value": "79.7 KiB",
+     "verdict": "PASS",
+     "note": ""
+    },
+    {
+     "name": "images without width+height",
+     "value": 0,
+     "verdict": "PASS",
+     "note": ""
+    },
+    {
+     "name": "below-fold images not lazy",
+     "value": 0,
+     "verdict": "PASS",
+     "note": ""
+    },
+    {
+     "name": "oversized images (natural > 2.2x shown)",
+     "value": 0,
+     "verdict": "PASS",
+     "note": ""
+    },
+    {
+     "name": "WebGL live at load",
+     "value": 0,
+     "verdict": "PASS",
+     "note": ""
+    },
+    {
+     "name": "WebGL live at bottom",
+     "value": 0,
+     "verdict": "PASS",
+     "note": ""
+    },
+    {
+     "name": "WebGL peak live",
+     "value": 0,
+     "verdict": "PASS",
+     "note": "0 contexts made in all"
+    },
+    {
+     "name": "long tasks",
+     "value": 4,
+     "verdict": "PASS",
+     "note": "runs 2, 4..4, busy host, max 1004ms"
+    },
+    {
+     "name": "blocking time",
+     "value": "1575.5 ms",
+     "verdict": "WARN",
+     "note": "runs 2, 1153..1998, busy host ms; at load 271.5ms"
+    },
+    {
+     "name": "FCP (CPU, relative)",
+     "value": "160 ms",
+     "verdict": "PASS",
+     "note": "runs 2, 0..320, busy host"
+    },
+    {
+     "name": "LCP (CPU, relative)",
+     "value": "160 ms",
+     "verdict": "PASS",
+     "note": "runs 2, 0..320, busy host, p.mt-1.5"
+    },
+    {
+     "name": "layout shift",
+     "value": "0.006",
+     "verdict": "PASS",
+     "note": "runs 2, 0.006..0.006; at load 0.003"
+    },
+    {
+     "name": "modules loaded, never mounted",
+     "value": 0,
+     "verdict": "PASS",
+     "note": ""
+    },
+    {
+     "name": "broken requests",
+     "value": 0,
+     "verdict": "PASS",
+     "note": ""
+    },
+    {
+     "name": "page height",
+     "value": "1 screens",
+     "verdict": "PASS",
+     "note": "DOM 224 nodes"
+    }
+   ]
+  },
+  {
+   "w": 390,
+   "rows": [
+    {
+     "name": "host CPU load (before/after)",
+     "value": "72/76 %",
+     "verdict": "WARN",
+     "note": "busy host: timing verdicts capped at WARN, rerun when idle"
+    },
+    {
+     "name": "total transfer",
+     "value": "17513.3 KiB",
+     "verdict": "FAIL",
+     "note": "html 10.3K  css 9K  js 1895.6K  font 79.7K  other 15518.8K"
+    },
+    {
+     "name": "requests",
+     "value": 41,
+     "verdict": "PASS",
+     "note": "35 by load"
+    },
+    {
+     "name": "images bytes",
+     "value": "0 KiB",
+     "verdict": "PASS",
+     "note": "0 files"
+    },
+    {
+     "name": "JS parsed",
+     "value": "11844.1 KiB",
+     "verdict": "FAIL",
+     "note": "28 files, 1895.6K gz"
+    },
+    {
+     "name": "CSS",
+     "value": "9 KiB",
+     "verdict": "PASS",
+     "note": "1 files"
+    },
+    {
+     "name": "font families",
+     "value": 3,
+     "verdict": "WARN",
+     "note": "Geist, Geist Mono, __nextjs-Geist"
+    },
+    {
+     "name": "font files",
+     "value": 3,
+     "verdict": "PASS",
+     "note": "79.7K"
+    },
+    {
+     "name": "font bytes",
+     "value": "79.7 KiB",
+     "verdict": "PASS",
+     "note": ""
+    },
+    {
+     "name": "images without width+height",
+     "value": 0,
+     "verdict": "PASS",
+     "note": ""
+    },
+    {
+     "name": "below-fold images not lazy",
+     "value": 0,
+     "verdict": "PASS",
+     "note": ""
+    },
+    {
+     "name": "oversized images (natural > 2.2x shown)",
+     "value": 0,
+     "verdict": "PASS",
+     "note": ""
+    },
+    {
+     "name": "WebGL live at load",
+     "value": 0,
+     "verdict": "PASS",
+     "note": ""
+    },
+    {
+     "name": "WebGL live at bottom",
+     "value": 0,
+     "verdict": "PASS",
+     "note": ""
+    },
+    {
+     "name": "WebGL peak live",
+     "value": 0,
+     "verdict": "PASS",
+     "note": "0 contexts made in all"
+    },
+    {
+     "name": "long tasks",
+     "value": 5,
+     "verdict": "PASS",
+     "note": "runs 2, 4..6, busy host, max 1654ms"
+    },
+    {
+     "name": "blocking time",
+     "value": "2158.5 ms",
+     "verdict": "WARN",
+     "note": "runs 2, 1483..2834, busy host ms; at load 420.5ms"
+    },
+    {
+     "name": "FCP (CPU, relative)",
+     "value": "0 ms",
+     "verdict": "PASS",
+     "note": "runs 2, 0..0, busy host"
+    },
+    {
+     "name": "LCP (CPU, relative)",
+     "value": "0 ms",
+     "verdict": "PASS",
+     "note": "runs 2, 0..0, busy host, "
+    },
+    {
+     "name": "layout shift",
+     "value": "0.015",
+     "verdict": "PASS",
+     "note": "runs 2, 0.015..0.015; at load 0.000"
+    },
+    {
+     "name": "modules loaded, never mounted",
+     "value": 0,
+     "verdict": "PASS",
+     "note": ""
+    },
+    {
+     "name": "broken requests",
+     "value": 0,
+     "verdict": "PASS",
+     "note": ""
+    },
+    {
+     "name": "page height",
+     "value": "1 screens",
+     "verdict": "PASS",
+     "note": "DOM 224 nodes"
+    }
+   ]
+  }
+ ]
+}
