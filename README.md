@@ -37,7 +37,7 @@ All installed icon libraries are **100% free and open-source** (MIT / ISC) and c
 
 | Package | License | Type | Best Use in Glasses Tester |
 | :--- | :--- | :--- | :--- |
-| **`lucide-animated`** (+ `motion`) | MIT | Hover & imperative animated Lucide icons | Primary action buttons (hide/show glasses `EyeIcon`, recenter `RotateCCWIcon`, sliders `SlidersHorizontalIcon`); also compatible with copy-paste icons from [lucide-animated.com](https://lucide-animated.com/) |
+| **`lucide-animated`** (+ `motion`) | MIT | Hover & imperative animated Lucide icons | Primary action buttons (hide/show glasses `EyeIcon`/`EyeOffIcon`, sliders `SlidersHorizontalIcon`); also compatible with copy-paste icons from [lucide-animated.com](https://lucide-animated.com/) |
 | **`@animateicons/react`** | MIT | 1,100+ animated Lucide & Hugeicons (`motion/react`) | Button-level hover/click micro-interactions via `useIconHover` (`@animateicons/react/lucide`, `@animateicons/react/huge`) |
 | **`@iconify/react`** + **`@iconify-json/line-md`** + **`@iconify-json/svg-spinners`** | MIT | Offline-bundled stroke-drawn & spinner SVG icons + 200k+ universal icons | Camera/AR model loading spinners (`svg-spinners`) and smooth state transitions (`line-md`) |
 | **`@phosphor-icons/react`** | MIT | Modern 6-weight icons (`thin`, `light`, `regular`, `bold`, `fill`, `duotone`) | Eyewear silhouettes & active tab indicators (`Sunglasses`, `Eyeglasses`, `VideoCamera` with `weight="duotone"` on glass surfaces) |
@@ -47,8 +47,8 @@ All installed icon libraries are **100% free and open-source** (MIT / ISC) and c
 
 ```tsx
 // 1. Lucide Animated (hover or ref-triggered via Motion)
-import { EyeIcon, RotateCCWIcon } from "lucide-animated";
-<RotateCCWIcon size={20} animateOnHover />
+import { EyeIcon, SlidersHorizontalIcon } from "lucide-animated";
+<EyeIcon size={20} animateOnHover />
 
 // 2. AnimateIcons (button-wide hover/click trigger across Lucide & Hugeicons)
 import { useIconHover } from "@animateicons/react";
