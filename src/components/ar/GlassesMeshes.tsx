@@ -5,6 +5,7 @@ import { DoubleSide, FrontSide } from "three";
 import {
   buildGlassesStyleGeometries,
   GLASSES_ANCHOR_CM,
+  GLASSES_FIT_SCALE,
   GLASSES_PANTOSCOPIC_TILT_RAD,
 } from "@/lib/glassesGeometry";
 import type { GlassesConfig } from "@/types/glasses";
@@ -27,13 +28,16 @@ export function GlassesMeshes({ config }: GlassesMeshesProps) {
     };
   }, [geometries]);
 
-  const clearcoat = config.frameMetalness < 0.5 ? 0.65 : 0.25;
-  const hardwareColor = config.frameMetalness >= 0.6 ? config.frameColor : "#d4d8e0";
+  const isMetallicFrame = config.frameMetalness >= 0.5;
+  const frameClearcoat = isMetallicFrame ? 0.2 : 0.35;
+  const frameEnvIntensity = isMetallicFrame ? 0.88 : 0.32;
+  const hardwareColor = config.frameMetalness >= 0.6 ? config.frameColor : "#cfd5df";
 
   return (
     <group
       position={GLASSES_ANCHOR_CM}
       rotation={[GLASSES_PANTOSCOPIC_TILT_RAD, 0, 0]}
+      scale={GLASSES_FIT_SCALE}
     >
       {/* Primary Frame & Temple Arms */}
       <mesh geometry={geometries.frame} renderOrder={1}>
@@ -41,9 +45,9 @@ export function GlassesMeshes({ config }: GlassesMeshesProps) {
           color={config.frameColor}
           metalness={config.frameMetalness}
           roughness={config.frameRoughness}
-          clearcoat={clearcoat}
-          clearcoatRoughness={0.14}
-          envMapIntensity={1.35}
+          clearcoat={frameClearcoat}
+          clearcoatRoughness={0.22}
+          envMapIntensity={frameEnvIntensity}
           side={FrontSide}
         />
       </mesh>
@@ -52,9 +56,9 @@ export function GlassesMeshes({ config }: GlassesMeshesProps) {
       <mesh geometry={geometries.hardware} renderOrder={1}>
         <meshPhysicalMaterial
           color={hardwareColor}
-          metalness={0.9}
-          roughness={0.2}
-          envMapIntensity={1.4}
+          metalness={0.88}
+          roughness={0.24}
+          envMapIntensity={0.9}
           side={FrontSide}
         />
       </mesh>
@@ -65,13 +69,13 @@ export function GlassesMeshes({ config }: GlassesMeshesProps) {
           color={config.lensColor}
           transparent
           opacity={config.lensOpacity}
-          metalness={0.08}
-          roughness={0.05}
+          metalness={0.04}
+          roughness={0.12}
           ior={1.5}
-          reflectivity={0.92}
-          clearcoat={1}
-          clearcoatRoughness={0.04}
-          envMapIntensity={1.65}
+          reflectivity={0.42}
+          clearcoat={0.35}
+          clearcoatRoughness={0.1}
+          envMapIntensity={0.28}
           depthWrite={false}
           side={DoubleSide}
         />
