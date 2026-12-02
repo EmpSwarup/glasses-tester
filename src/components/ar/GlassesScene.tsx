@@ -136,9 +136,9 @@ export function GlassesScene({
     <>
       <RoomEnvironmentLighting />
       <CoverCameraSync videoDimensions={videoDimensions} />
-      <ambientLight intensity={0.45} />
-      <directionalLight position={[14, 24, 32]} intensity={1.15} />
-      <directionalLight position={[-18, -6, 18]} intensity={0.45} />
+      <ambientLight intensity={0.55} />
+      <directionalLight position={[14, 24, 32]} intensity={0.8} />
+      <directionalLight position={[-18, -6, 18]} intensity={0.35} />
       <TrackedGlassesRig poseRef={poseRef} config={config} visible={visible} />
     </>
   );
