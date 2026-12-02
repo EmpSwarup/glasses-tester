@@ -7,7 +7,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "test": "node --no-warnings --test src/lib/poseMath.test.ts",
+    "test": "node --no-warnings --test src/lib/poseMath.test.ts src/lib/glassesGeometry.test.ts",
     "postinstall": "node -e \"const fs=require('fs'),src='node_modules/@mediapipe/tasks-vision/wasm',dst='public/wasm';if(fs.existsSync(src)){fs.mkdirSync(dst,{recursive:true});for(const f of fs.readdirSync(src))fs.copyFileSync(src+'/'+f,dst+'/'+f);}\""
   },
   "dependencies": {
