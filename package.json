@@ -6,7 +6,9 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "test": "node --no-warnings --test src/lib/poseMath.test.ts",
+    "postinstall": "node -e \"const fs=require('fs'),src='node_modules/@mediapipe/tasks-vision/wasm',dst='public/wasm';if(fs.existsSync(src)){fs.mkdirSync(dst,{recursive:true});for(const f of fs.readdirSync(src))fs.copyFileSync(src+'/'+f,dst+'/'+f);}\""
   },
   "dependencies": {
     "@animateicons/react": "^0.13.0",
