@@ -5,6 +5,10 @@ import type { VideoDimensions, WebcamStatus } from "@/types/glasses";
 
 const DEFAULT_DIMENSIONS: VideoDimensions = { width: 1280, height: 720 };
 
+export interface UseWebcamOptions {
+  enabled?: boolean;
+}
+
 export interface UseWebcamResult {
   videoRef: React.RefObject<HTMLVideoElement | null>;
   status: WebcamStatus;
@@ -26,30 +30,31 @@ function classifyMediaError(err: unknown): {
     return {
       status: "denied",
       message:
-        "Camera permission was denied. Allow camera access in your browser address bar and try again.",
+        "Camera permission was blocked. Allow camera access in your browser address bar, then try again.",
     };
   }
   if (name === "NotFoundError" || name === "DevicesNotFoundError") {
     return {
       status: "unavailable",
-      message: "No webcam was detected on this device.",
+      message: "No camera was detected on this device.",
     };
   }
   if (name === "NotReadableError" || name === "TrackStartError") {
     return {
       status: "error",
       message:
-        "Your webcam is currently in use by another application. Close it and retry.",
+        "Your camera is in use by another app. Close it and try again.",
     };
   }
   return {
     status: "error",
     message:
-      err instanceof Error ? err.message : "Unable to start webcam stream.",
+      err instanceof Error ? err.message : "Unable to start camera stream.",
   };
 }
 
-export function useWebcam(): UseWebcamResult {
+export function useWebcam(options: UseWebcamOptions = {}): UseWebcamResult {
+  const { enabled = true } = options;
   const videoRef = useRef<HTMLVideoElement | null>(null);
   const [status, setStatus] = useState<WebcamStatus>("idle");
   const [errorMessage, setErrorMessage] = useState<string | null>(null);
@@ -62,6 +67,15 @@ export function useWebcam(): UseWebcamResult {
   }, []);
 
   useEffect(() => {
+    const videoElAtMount = videoRef.current;
+
+    if (!enabled) {
+      if (videoElAtMount) {
+        videoElAtMount.srcObject = null;
+      }
+      return;
+    }
+
     let cancelled = false;
     let activeStream: MediaStream | null = null;
 
@@ -140,7 +154,6 @@ export function useWebcam(): UseWebcamResult {
 
     void startCamera();
 
-    const videoElAtMount = videoRef.current;
     return () => {
       cancelled = true;
       stopStream(activeStream);
@@ -148,7 +161,13 @@ export function useWebcam(): UseWebcamResult {
         videoElAtMount.srcObject = null;
       }
     };
-  }, [attempt]);
+  }, [attempt, enabled]);
 
-  return { videoRef, status, errorMessage, dimensions, retry };
+  return {
+    videoRef,
+    status: enabled ? status : "idle",
+    errorMessage: enabled ? errorMessage : null,
+    dimensions,
+    retry,
+  };
 }
