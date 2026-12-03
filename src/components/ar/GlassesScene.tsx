@@ -9,6 +9,11 @@ import { buildHeadOccluderGeometry } from "@/lib/glassesGeometry";
 import { computeCoverCameraFov, MEDIAPIPE_CAMERA_FOV_DEG } from "@/lib/poseMath";
 import type { GlassesConfig, HeadPose, VideoDimensions } from "@/types/glasses";
 
+export interface StudioRotationTarget {
+  yaw: number;
+  pitch: number;
+}
+
 function RoomEnvironmentLighting() {
   const gl = useThree((s) => s.gl);
   const get = useThree((s) => s.get);
@@ -67,6 +72,26 @@ function CoverCameraSync({
   return null;
 }
 
+function StudioCameraSync() {
+  const size = useThree((s) => s.size);
+  const get = useThree((s) => s.get);
+
+  useEffect(() => {
+    const cam = get().camera;
+    if (!(cam instanceof PerspectiveCamera)) return;
+
+    const aspect = size.height > 0 ? size.width / size.height : 1.5;
+    cam.fov = aspect < 1.2 ? 38 : 32;
+    cam.near = 0.5;
+    cam.far = 200;
+    cam.position.set(0, 1.3, aspect < 1.45 ? 31 : 27);
+    cam.lookAt(0, 1.0, 0);
+    cam.updateProjectionMatrix();
+  }, [get, size.height, size.width]);
+
+  return null;
+}
+
 function HeadOccluder() {
   const geometry = useMemo(() => buildHeadOccluderGeometry(), []);
 
@@ -119,6 +144,42 @@ function TrackedGlassesRig({
   );
 }
 
+interface StudioGlassesRigProps {
+  config: GlassesConfig;
+  rotationTargetRef: React.RefObject<StudioRotationTarget>;
+  reducedMotion: boolean;
+}
+
+function StudioGlassesRig({
+  config,
+  rotationTargetRef,
+  reducedMotion,
+}: StudioGlassesRigProps) {
+  const groupRef = useRef<Group>(null);
+
+  useFrame((_, delta) => {
+    const group = groupRef.current;
+    if (!group) return;
+
+    const target = rotationTargetRef.current;
+    if (reducedMotion) {
+      group.rotation.y = target.yaw;
+      group.rotation.x = target.pitch;
+      return;
+    }
+
+    const alpha = 1 - Math.exp(-12 * Math.min(delta, 0.05));
+    group.rotation.y += (target.yaw - group.rotation.y) * alpha;
+    group.rotation.x += (target.pitch - group.rotation.x) * alpha;
+  });
+
+  return (
+    <group ref={groupRef} position={[0, -0.4, 0]}>
+      <GlassesMeshes config={config} />
+    </group>
+  );
+}
+
 export interface GlassesSceneProps {
   poseRef: React.RefObject<HeadPose>;
   config: GlassesConfig;
@@ -140,6 +201,34 @@ export function GlassesScene({
       <directionalLight position={[14, 24, 32]} intensity={0.8} />
       <directionalLight position={[-18, -6, 18]} intensity={0.35} />
       <TrackedGlassesRig poseRef={poseRef} config={config} visible={visible} />
+    </>
+  );
+}
+
+export interface StudioGlassesSceneProps {
+  config: GlassesConfig;
+  rotationTargetRef: React.RefObject<StudioRotationTarget>;
+  reducedMotion: boolean;
+}
+
+export function StudioGlassesScene({
+  config,
+  rotationTargetRef,
+  reducedMotion,
+}: StudioGlassesSceneProps) {
+  return (
+    <>
+      <RoomEnvironmentLighting />
+      <StudioCameraSync />
+      <ambientLight intensity={0.7} />
+      <directionalLight position={[16, 22, 28]} intensity={1.1} />
+      <directionalLight position={[-18, -4, 16]} intensity={0.45} />
+      <directionalLight position={[0, -14, -18]} intensity={0.3} />
+      <StudioGlassesRig
+        config={config}
+        rotationTargetRef={rotationTargetRef}
+        reducedMotion={reducedMotion}
+      />
     </>
   );
 }
