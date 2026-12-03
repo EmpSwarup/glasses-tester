@@ -1,0 +1,304 @@
+{
+ "page": "http://localhost:3000",
+ "partial": false,
+ "results": [
+  {
+   "w": 1440,
+   "rows": [
+    {
+     "name": "host CPU load (before/after)",
+     "value": "25/30 %",
+     "verdict": "PASS",
+     "note": ""
+    },
+    {
+     "name": "total transfer",
+     "value": "1722.7 KiB",
+     "verdict": "WARN",
+     "note": "html 9.6K  css 10.6K  js 1628.5K  font 62.7K  other 11.3K"
+    },
+    {
+     "name": "requests",
+     "value": 32,
+     "verdict": "PASS",
+     "note": "31 by load"
+    },
+    {
+     "name": "images bytes",
+     "value": "0 KiB",
+     "verdict": "PASS",
+     "note": "0 files"
+    },
+    {
+     "name": "JS parsed",
+     "value": "8454.5 KiB",
+     "verdict": "FAIL",
+     "note": "25 files, 1628.5K gz"
+    },
+    {
+     "name": "CSS",
+     "value": "10.6 KiB",
+     "verdict": "PASS",
+     "note": "1 files"
+    },
+    {
+     "name": "font families",
+     "value": 3,
+     "verdict": "WARN",
+     "note": "Funnel Display, Funnel Sans, __nextjs-Geist"
+    },
+    {
+     "name": "font files",
+     "value": 3,
+     "verdict": "PASS",
+     "note": "62.7K"
+    },
+    {
+     "name": "font bytes",
+     "value": "62.7 KiB",
+     "verdict": "PASS",
+     "note": ""
+    },
+    {
+     "name": "images without width+height",
+     "value": 0,
+     "verdict": "PASS",
+     "note": ""
+    },
+    {
+     "name": "below-fold images not lazy",
+     "value": 0,
+     "verdict": "PASS",
+     "note": ""
+    },
+    {
+     "name": "oversized images (natural > 2.2x shown)",
+     "value": 0,
+     "verdict": "PASS",
+     "note": ""
+    },
+    {
+     "name": "WebGL live at load",
+     "value": 1,
+     "verdict": "PASS",
+     "note": ""
+    },
+    {
+     "name": "WebGL live at bottom",
+     "value": 1,
+     "verdict": "PASS",
+     "note": ""
+    },
+    {
+     "name": "WebGL peak live",
+     "value": 1,
+     "verdict": "PASS",
+     "note": "1 contexts made in all"
+    },
+    {
+     "name": "long tasks (WebGL off)",
+     "value": 2,
+     "verdict": "PASS",
+     "note": "runs 2, 2..2, max 177ms"
+    },
+    {
+     "name": "blocking time (WebGL off)",
+     "value": "141.5 ms",
+     "verdict": "PASS",
+     "note": "runs 2, 128..155 ms; at load 141.5ms"
+    },
+    {
+     "name": "FCP (CPU, relative)",
+     "value": "246 ms",
+     "verdict": "PASS",
+     "note": "runs 2, 240..252"
+    },
+    {
+     "name": "LCP (CPU, relative)",
+     "value": "660 ms",
+     "verdict": "PASS",
+     "note": "runs 2, 588..732, h1.studio-h1"
+    },
+    {
+     "name": "layout shift",
+     "value": "0.000",
+     "verdict": "PASS",
+     "note": "runs 2, 0.000..0.000; at load 0.000"
+    },
+    {
+     "name": "  info: one load with WebGL on the CPU",
+     "value": "4194 ms",
+     "verdict": "INFO",
+     "note": "46 long tasks; SwiftShader runs shaders on the CPU, not a verdict, and shader compile on a real GPU is not measured"
+    },
+    {
+     "name": "modules loaded, never mounted",
+     "value": 0,
+     "verdict": "PASS",
+     "note": ""
+    },
+    {
+     "name": "broken requests",
+     "value": 0,
+     "verdict": "PASS",
+     "note": ""
+    },
+    {
+     "name": "page height",
+     "value": "1 screens",
+     "verdict": "PASS",
+     "note": "DOM 188 nodes"
+    }
+   ]
+  },
+  {
+   "w": 390,
+   "rows": [
+    {
+     "name": "host CPU load (before/after)",
+     "value": "25/30 %",
+     "verdict": "PASS",
+     "note": ""
+    },
+    {
+     "name": "total transfer",
+     "value": "1721 KiB",
+     "verdict": "WARN",
+     "note": "html 9.6K  css 10.6K  js 1628.5K  font 62.7K  other 9.6K"
+    },
+    {
+     "name": "requests",
+     "value": 31,
+     "verdict": "PASS",
+     "note": "30 by load"
+    },
+    {
+     "name": "images bytes",
+     "value": "0 KiB",
+     "verdict": "PASS",
+     "note": "0 files"
+    },
+    {
+     "name": "JS parsed",
+     "value": "8454.5 KiB",
+     "verdict": "FAIL",
+     "note": "25 files, 1628.5K gz"
+    },
+    {
+     "name": "CSS",
+     "value": "10.6 KiB",
+     "verdict": "PASS",
+     "note": "1 files"
+    },
+    {
+     "name": "font families",
+     "value": 3,
+     "verdict": "WARN",
+     "note": "Funnel Display, Funnel Sans, __nextjs-Geist"
+    },
+    {
+     "name": "font files",
+     "value": 3,
+     "verdict": "PASS",
+     "note": "62.7K"
+    },
+    {
+     "name": "font bytes",
+     "value": "62.7 KiB",
+     "verdict": "PASS",
+     "note": ""
+    },
+    {
+     "name": "images without width+height",
+     "value": 0,
+     "verdict": "PASS",
+     "note": ""
+    },
+    {
+     "name": "below-fold images not lazy",
+     "value": 0,
+     "verdict": "PASS",
+     "note": ""
+    },
+    {
+     "name": "oversized images (natural > 2.2x shown)",
+     "value": 0,
+     "verdict": "PASS",
+     "note": ""
+    },
+    {
+     "name": "WebGL live at load",
+     "value": 1,
+     "verdict": "PASS",
+     "note": ""
+    },
+    {
+     "name": "WebGL live at bottom",
+     "value": 1,
+     "verdict": "PASS",
+     "note": ""
+    },
+    {
+     "name": "WebGL peak live",
+     "value": 1,
+     "verdict": "PASS",
+     "note": "1 contexts made in all"
+    },
+    {
+     "name": "long tasks (WebGL off)",
+     "value": 2,
+     "verdict": "PASS",
+     "note": "runs 2, 2..2, max 209ms"
+    },
+    {
+     "name": "blocking time (WebGL off)",
+     "value": "163 ms",
+     "verdict": "PASS",
+     "note": "runs 2, 152..174 ms; at load 163ms"
+    },
+    {
+     "name": "FCP (CPU, relative)",
+     "value": "210 ms",
+     "verdict": "PASS",
+     "note": "runs 2, 208..212"
+    },
+    {
+     "name": "LCP (CPU, relative)",
+     "value": "1262 ms",
+     "verdict": "PASS",
+     "note": "runs 2, 1216..1308, "
+    },
+    {
+     "name": "layout shift",
+     "value": "0.000",
+     "verdict": "PASS",
+     "note": "runs 2, 0.000..0.000; at load 0.000"
+    },
+    {
+     "name": "  info: one load with WebGL on the CPU",
+     "value": "3459 ms",
+     "verdict": "INFO",
+     "note": "7 long tasks; SwiftShader runs shaders on the CPU, not a verdict, and shader compile on a real GPU is not measured"
+    },
+    {
+     "name": "modules loaded, never mounted",
+     "value": 0,
+     "verdict": "PASS",
+     "note": ""
+    },
+    {
+     "name": "broken requests",
+     "value": 0,
+     "verdict": "PASS",
+     "note": ""
+    },
+    {
+     "name": "page height",
+     "value": "1 screens",
+     "verdict": "PASS",
+     "note": "DOM 188 nodes"
+    }
+   ]
+  }
+ ]
+}
