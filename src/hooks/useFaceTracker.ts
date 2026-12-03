@@ -77,8 +77,12 @@ export function useFaceTracker({
     smootherRef.current.reset();
   }, []);
 
-  // Initialize local MediaPipe FaceLandmarker once on the client.
+  // Lazy-initialize local MediaPipe FaceLandmarker only when AR tracking is enabled.
   useEffect(() => {
+    if (!enabled || landmarkerRef.current) {
+      return;
+    }
+
     let cancelled = false;
 
     async function init() {
@@ -107,6 +111,12 @@ export function useFaceTracker({
 
     return () => {
       cancelled = true;
+    };
+  }, [enabled]);
+
+  // Release MediaPipe resources on unmount.
+  useEffect(() => {
+    return () => {
       if (landmarkerRef.current) {
         landmarkerRef.current.close();
         landmarkerRef.current = null;
